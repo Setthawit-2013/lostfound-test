@@ -285,7 +285,8 @@ setTimeout(()=>{if(!window.FB)$('#app').innerHTML=shell('<div class="box" role="
 import{initializeApp}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import{getAuth,signInWithEmailAndPassword as signIn,signOut,onAuthStateChanged as onAuth,GoogleAuthProvider,signInWithPopup}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import{getFirestore,doc,getDoc,getDocs,setDoc,addDoc,updateDoc,collection,serverTimestamp,query,orderBy,limit}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
-const app=initializeApp({apiKey:"AIzaSyBt84pODtJ2myVRPFeCk6xn6kEQlRN6Wys",authDomain:"smart-lost-found-d9344.firebaseapp.com",projectId:"smart-lost-found-d9344",storageBucket:"smart-lost-found-d9344.firebasestorage.app",messagingSenderId:"246058002375",appId:"1:246058002375:web:66b3e42360b1b5b97f5be2"});
+// TEST PROJECT ONLY. Paste the exact apiKey from Firebase Console > Project settings > General > Your apps > lostfound-test > SDK setup and configuration > Config.
+const app=initializeApp({apiKey:"PASTE_TEST_PROJECT_API_KEY_HERE",authDomain:"smart-lost-found-testing.firebaseapp.com",projectId:"smart-lost-found-testing",storageBucket:"smart-lost-found-testing.firebasestorage.app",messagingSenderId:"78162244502",appId:"1:78162244502:web:aa77c99c4d77d62d2ea3b7"});
 window.FB={auth:getAuth(app),db:getFirestore(app),signIn,signOut,onAuth,signInPopup:signInWithPopup,Google:GoogleAuthProvider,doc,getDoc,getDocs,setDoc,addDoc,updateDoc,collection,serverTimestamp,query,orderBy,limit};
 window.boot();
 </script>
